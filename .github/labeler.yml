@@ -1,0 +1,14 @@
+# Add 'frontend' label to any changes in 'js' or 'index.html'
+frontend:
+  - changed-files:
+    - any-glob-to-any-file: ['js/**/*', 'index.html']
+
+# Add 'documentation' label to any changes in 'README.md' or 'docs'
+documentation:
+  - changed-files:
+    - any-glob-to-any-file: ['README.md', 'docs/**/*']
+
+# Add 'configuration' label to any changes in config files
+configuration:
+  - changed-files:
+    - any-glob-to-any-file: ['*.json', '*.config.js', '*.toml', '*.yml', '.env*']

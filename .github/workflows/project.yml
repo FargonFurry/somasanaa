@@ -1,0 +1,17 @@
+name: Auto Project
+
+on:
+  issues:
+    types: [opened]
+  pull_request:
+    types: [opened]
+
+jobs:
+  project:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: alex-page/github-project-automation-plus@v0.9.0
+        with:
+          project: StudyHub
+          column: To do
+          repo-token: ${{ secrets.GITHUB_TOKEN }}
